@@ -14,7 +14,6 @@ from evidently.presets import DataDriftPreset
 
 from src.schema import FEATURES, validate
 
-
 PROJECT_DIR = Path(__file__).resolve().parent
 REFERENCE_PATH = PROJECT_DIR / "data" / "churn_v1.csv"
 CURRENT_PATH = PROJECT_DIR / "data" / "churn_v2.csv"
