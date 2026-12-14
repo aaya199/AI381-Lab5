@@ -16,7 +16,7 @@ from src.schema import FEATURES, validate
 
 PROJECT_DIR = Path(__file__).resolve().parent
 REFERENCE_PATH = PROJECT_DIR / "data" / "churn_v1.csv"
-CURRENT_PATH = PROJECT_DIR / "data" / "churn_v2.csv"
+CURRENT_PATH = PROJECT_DIR / "data" / "churn_v2_shifted.csv"
 REPORT_DIR = PROJECT_DIR / "reports"
 REPORT_PATH = REPORT_DIR / "drift_report.html"
 
