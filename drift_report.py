@@ -38,7 +38,7 @@ def main() -> None:
     current_data = load_features(CURRENT_PATH)
 
     print(f"Reference dataset: {len(reference_data)} rows")
-    print(f"Current dataset: {len(current_data)} rows")
+    print(f"Current dataset:{len(current_data)} rows")
     print(f"Features compared: {FEATURES}")
 
     REPORT_DIR.mkdir(parents=True, exist_ok=True)
