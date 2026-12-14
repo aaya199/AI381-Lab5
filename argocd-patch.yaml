@@ -1,0 +1,12 @@
+spec:
+  ignoreDifferences:
+    - group: apps
+      kind: Deployment
+      name: churn-api
+      namespace: churn
+      jsonPointers:
+        - /spec/replicas
+  syncPolicy:
+    syncOptions:
+      - CreateNamespace=true
+      - RespectIgnoreDifferences=true
