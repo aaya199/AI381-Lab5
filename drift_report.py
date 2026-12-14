@@ -29,8 +29,8 @@ def load_features(csv_path: Path) -> pd.DataFrame:
     dataframe = pd.read_csv(csv_path)
     dataframe = validate(dataframe, need_target=True)
 
-    # Compare the model input features only.
-    # customer_id is an identifier, and churn is the target label.
+    # Compare model input features only; customer_id is an identifier,
+    # and churn is the target label.
     return dataframe[FEATURES].copy()
 
 
@@ -56,5 +56,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-        main()
-print("\nReport saved successfully:", REPORT_PATH)        
+    main()
