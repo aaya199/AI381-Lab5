@@ -56,5 +56,5 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
-print("\nReport saved successfully:", REPORT_PATH)
+        main()
+print("\nReport saved successfully:", REPORT_PATH)        
